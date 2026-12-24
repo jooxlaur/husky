@@ -1,5 +1,5 @@
 /* Husky — la copie hors ligne. Change le numéro de VERSION à chaque mise à jour. */
-var VERSION = 'husky-9';
+var VERSION = 'husky-19';
 var FILES = ['./', 'index.html', 'style.css', 'engine.js', 'simple.js', 'real.js', 'expert.js', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'fonts/nunito-latin.woff2', 'fonts/nunito-latin-ext.woff2'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));

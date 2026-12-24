@@ -56,7 +56,7 @@ svg{display:block;width:100%;height:auto}
 .bar i{display:block;height:100%;background:var(--blue);border-radius:10px;transition:width .2s}
 .step{color:var(--soft);font-weight:700;font-size:16px}
 .steprow{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:36px}
-.replay{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--sheet);color:var(--blue);font-weight:800;font-size:15px;border-radius:999px;padding:7px 12px;box-shadow:0 3px 0 var(--line)}
+.replay{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:6px;border:0;background:var(--sheet);color:var(--blue);font-weight:800;font-size:15px;border-radius:999px;padding:7px 12px;box-shadow:0 3px 0 var(--line)}
 .replay svg{width:16px;height:16px;flex:none}
 .replay:active{transform:translateY(2px);box-shadow:none}
 .txt{font-size:clamp(19px,2.6vw,23px);font-weight:600;min-height:5.8em;line-height:1.4;text-wrap:pretty;overflow-wrap:break-word}

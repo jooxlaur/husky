@@ -10,7 +10,7 @@
      v.eyes : 'open', 'happy' ou 'sleep' ; v.tongue : la langue dépasse. */
   function head(a, v) {
     v = v || {};
-    var E = mir(at(a + 1, [['l', 'M-46,-18 Q-54,-58 -40,-72 Q-20,-62 -10,-42 Z', { f: G }], ['h', 'M-41,-34 Q-44,-54 -38,-60 Q-27,-53 -21,-43 Z', { f: PK }]]));
+    var E = mir(at(a + 1, [['l', 'M-45,-20 Q-50,-58 -35,-74 Q-17,-62 -8,-43 Z', { f: G }], ['h', 'M-39,-36 Q-41,-55 -34,-62 Q-24,-54 -18,-44 Z', { f: PK }]]));
     E = E.concat(at(a, [['l', HEAD, { f: G }]]));
     E = E.concat(at(a + 2, [['h', MASK, { f: W }]]));
     if (v.eyes === 'happy') E = E.concat(mir(at(a + 3, [['l', 'M-25,-4 Q-18,-13 -11,-4']])));
@@ -38,7 +38,7 @@
   function side(sBody, sNear, sFar, sTail, sBelly) {
     return [].concat(
       at(sFar, [['l', 'M88,134 L89,162 Q86,165 86,169 Q86,174 92,174 L102,174 Q105,174 104,168 L104,134', { f: G2 }], ['l', 'M120,134 L122,162 Q118,165 118,169 Q118,174 124,174 L134,174 Q137,174 136,168 L136,134', { f: G2 }]]),
-      at(sTail, [['l', 'M152,100 C172,96 180,76 166,62 C158,58 150,64 154,72 C162,76 160,88 148,92 Z', { f: G }]]),
+      at(sTail, [['l', 'M150,102 C174,100 184,76 168,58 C158,52 146,60 151,70 C158,74 157,86 146,90 Z', { f: G }]]),
       at(sBody, [['l', 'M62,100 C62,88 76,84 92,86 L140,88 C156,90 162,104 158,120 C156,134 144,138 130,138 L80,138 C66,138 60,124 62,100 Z', { f: G }]]),
       at(sBelly, [['h', 'M70,124 C90,134 130,134 152,122 C150,134 140,138 130,138 L80,138 C74,138 70,132 70,124 Z', { f: W }]]),
       at(sNear, [['l', 'M74,136 L75,164 Q70,167 70,171 Q70,176 76,176 L90,176 Q94,176 93,170 L92,137', { f: W }], ['l', 'M134,137 L136,152 L133,164 Q128,167 128,171 Q128,176 134,176 L148,176 Q152,176 151,170 L152,150 L153,130', { f: W }],
@@ -121,36 +121,35 @@
   HK.add({ id: 'f-gamelle', sty: 'f', fam: 'vie', t: 'Miam, la gamelle', vb: 200,
     e: [].concat(
       T('translate(22,0)', side(6, 7, 8, 9, 99)),
-      at(10, [['l', 'M12,152 Q24,138 36,148 Q46,136 58,146 Q70,140 78,152 Z', { f: '#b07a45' }], ['l', 'M8,152 L15,172 Q17,176 23,176 L67,176 Q73,176 75,172 L82,152 Z', { f: '#ef6a5b' }], ['h', 'M4,177 L196,177']]),
+      at(10, [['l', 'M16,156 Q26,144 36,152 Q45,142 55,150 Q64,146 70,156 Z', { f: '#b07a45' }], ['l', 'M12,156 L18,172 Q20,176 25,176 L61,176 Q66,176 68,172 L74,156 Z', { f: '#ef6a5b' }], ['h', 'M4,177 L196,177']]),
       H(72, 104, 0.68, -10, 1, { eyes: 'happy', tongue: true })),
     x: [h1, h2, h3, h4h, h5t, 'Le corps en haricot derrière la tête.', 'Deux pattes devant toi.', 'Les deux autres pattes, entre les premières.', 'La queue en crosse : elle est haute, il est content.', 'La gamelle devant lui : un bol plus large en haut qu’en bas, avec une montagne de croquettes. Puis le sol.', 'Colorie : gamelle rouge, croquettes marron. Un husky mange deux fois par jour, toujours à la même heure.'] });
 
-  HK.add({ id: 'f-calin', sty: 'f', fam: 'enfant', t: 'Le câlin', vb: 200,
-    e: [].concat(
-      at(4, [['l', el(52, 186, 13, 6), { f: '#3d4b6e' }], ['l', el(80, 186, 13, 6), { f: '#3d4b6e' }], ['l', 'M44,100 C36,120 36,160 40,184 L90,184 C94,160 94,120 86,100 C72,92 56,92 44,100 Z', { f: OR }], ['h', 'M50,112 C46,128 46,146 50,156']]),
-      T('translate(50,36) scale(0.8)', sit(10, 10, 10, 11), 0.8),
-      at(12, [['l', 'M84,133 C104,131 126,138 146,142 C154,141 156,129 148,125 C128,115 104,102 82,105', { f: OR }], ['l', circ(150, 134, 6.5), { f: SKIN }]]),
-      H(130, 92, 0.78, -8, 5, { eyes: 'happy' }),
-      at(1, [['l', circ(64, 70, 25), { f: SKIN }]]),
-      at(2, [['l', 'M39,70 C36,44 50,36 64,36 C80,36 92,46 89,70 C82,58 72,54 60,56 C50,57 43,62 39,70 Z', { f: '#6b4a3a' }]]),
-      at(3, [['l', 'M50,74 Q55,68 60,74'], ['l', 'M68,74 Q73,68 78,74'], ['l', 'M56,82 Q64,90 72,82']]),
-      [[99, 'x', el(48, 82, 5, 3.5), { f: PK, o: 0.8 }], [99, 'x', el(80, 82, 5, 3.5), { f: PK, o: 0.8 }]],
-      at(13, [['l', 'M98,40 C88,30 84,22 90,18 C94,16 98,19 98,23 C98,19 102,16 106,18 C112,22 108,30 98,40 Z', { f: '#ef5b6b' }]])),
-    x: ['Commence par l’enfant : un rond pour sa tête.', 'Ses cheveux : une casquette qui suit le haut du rond, avec une frange.', 'Deux yeux qui sourient, et une grande bouche heureuse.', 'Son corps en forme de cloche, et ses deux chaussures.', 'À côté, la tête du husky, penchée vers l’enfant.', h2, h3, h4h, h5, 'Le corps du husky, assis : la poire, le ventre blanc, les pattes.', 'Sa queue touffue sur le côté.', 'Le bras de l’enfant passe autour du cou du husky, avec la main au bout.', 'Un cœur entre les deux têtes.', 'Colorie. Choisis la couleur du pull et des cheveux : c’est peut-être toi !'] });
-  /* ---------- Série 2 ---------- */
-  var BR = '#b07a45';
-  function bust(s) { return at(s, [['l', 'M62,150 Q40,170 34,200 L166,200 Q160,170 138,150 Z', { f: G }], ['h', 'M76,156 Q78,190 100,200 Q122,190 124,156 Z', { f: W }], ['h', 'M92,180 l8,8 l8,-8']]); }
   /* L'enfant : a = tête, a+1 = cheveux, a+2 = visage, a+3 = corps et chaussures. */
   function kid(a) {
     return {
-      body: at(a + 3, [['l', el(52, 186, 13, 6), { f: '#3d4b6e' }], ['l', el(80, 186, 13, 6), { f: '#3d4b6e' }], ['l', 'M44,100 C36,120 36,160 40,184 L90,184 C94,160 94,120 86,100 C72,92 56,92 44,100 Z', { f: OR }], ['h', 'M50,112 C46,128 46,146 50,156']]),
-      head: [].concat(at(a, [['l', circ(64, 70, 25), { f: SKIN }]]),
-        at(a + 1, [['l', 'M39,70 C36,44 50,36 64,36 C80,36 92,46 89,70 C82,58 72,54 60,56 C50,57 43,62 39,70 Z', { f: '#6b4a3a' }]]),
-        at(a + 2, [['l', 'M50,74 Q55,68 60,74'], ['l', 'M68,74 Q73,68 78,74'], ['l', 'M56,82 Q64,90 72,82']]),
-        [[99, 'x', el(48, 82, 5, 3.5), { f: PK, o: 0.8 }], [99, 'x', el(80, 82, 5, 3.5), { f: PK, o: 0.8 }]])
+      body: at(a + 3, [['l', 'M50,158 L50,183 L62,183 L62,158 Z', { f: '#6f8fc4' }], ['l', 'M66,158 L66,183 L78,183 L78,158 Z', { f: '#6f8fc4' }], ['l', el(54, 186, 11, 5.5), { f: '#3d4b6e' }], ['l', el(74, 186, 11, 5.5), { f: '#3d4b6e' }], ['l', 'M45,101 C35,116 33,140 37,160 L91,160 C95,140 93,116 83,101 C71,94 57,94 45,101 Z', { f: OR }], ['h', 'M52,112 C48,124 48,138 51,150']]),
+      head: [].concat(at(a, [['l', circ(63, 67, 31), { f: SKIN }]]),
+        at(a + 1, [['l', 'M32,67 C28.5,35 45.5,25 63,25 C83,25 97.5,37 94,67 C85.5,52 73,47 58,49.5 C45.5,51 37,57 32,67 Z', { f: '#6b4a3a' }]]),
+        at(a + 2, [['l', 'M45.5,72 Q52,64.5 58,72'], ['l', 'M68,72 Q74,64.5 80.5,72'], ['l', 'M53,82 Q63,92 73,82']]),
+        [[99, 'x', el(43, 83, 6, 4), { f: PK, o: 0.8 }], [99, 'x', el(83, 83, 6, 4), { f: PK, o: 0.8 }]])
     };
   }
-  var k1 = 'Commence par l’enfant : un rond pour sa tête.', k2 = 'Ses cheveux : une casquette qui suit le haut du rond, avec une frange.', k3 = 'Deux yeux qui sourient, et une grande bouche heureuse.', k4 = 'Son corps en forme de cloche, et ses deux chaussures.';
+  var k1 = 'Commence par l’enfant : un rond pour sa tête.', k2 = 'Ses cheveux : une casquette qui suit le haut du rond, avec une frange.', k3 = 'Deux yeux qui sourient, et une grande bouche heureuse.', k4 = 'Son pull en forme de cloche, deux jambes courtes et ses chaussures. Sa tête est grosse : presque la moitié de sa taille.';
+  HK.add({ id: 'f-calin', sty: 'f', fam: 'enfant', t: 'Le câlin', vb: 200,
+    e: (function () {
+      var K = kid(1);
+      return [].concat(K.body,
+        T('translate(50,36) scale(0.8)', sit(10, 10, 10, 11), 0.8),
+        at(12, [['l', 'M86,133 C104,131 126,138 146,142 C154,141 156,129 148,125 C128,115 104,104 84,106', { f: OR }], ['l', circ(150, 134, 6.5), { f: SKIN }]]),
+        H(132, 92, 0.78, -8, 5, { eyes: 'happy' }),
+        K.head,
+        at(13, [['l', 'M102,30 C92,20 88,12 94,8 C98,6 102,9 102,13 C102,9 106,6 110,8 C116,12 112,20 102,30 Z', { f: '#ef5b6b' }]]));
+    })(),
+    x: [k1, k2, k3, k4, 'À côté, la tête du husky, penchée vers l’enfant.', h2, h3, h4h, h5, 'Le corps du husky, assis : la poire, le ventre blanc, les pattes.', 'Sa queue touffue sur le côté.', 'Le bras de l’enfant passe autour du cou du husky, avec la main au bout.', 'Un cœur entre les deux têtes.', 'Colorie. Choisis la couleur du pull et des cheveux : c’est peut-être toi !'] });
+  /* ---------- Série 2 ---------- */
+  var BR = '#b07a45';
+  function bust(s) { return at(s, [['l', 'M62,150 Q40,170 34,200 L166,200 Q160,170 138,150 Z', { f: G }], ['h', 'M76,156 Q78,190 100,200 Q122,190 124,156 Z', { f: W }], ['h', 'M92,180 l8,8 l8,-8']]); }
   var RUN = [].concat(
     at(8, [['l', 'M86,130 L72,156 Q70,162 76,164 L82,164 Q86,162 88,158 L102,134', { f: G2 }], ['l', 'M124,132 L138,158 Q140,164 134,166 L128,166 Q124,164 122,160 L110,134', { f: G2 }]]),
     at(9, [['l', 'M154,98 C172,88 186,90 194,100 C182,104 172,112 156,114 Z', { f: G }]]),
